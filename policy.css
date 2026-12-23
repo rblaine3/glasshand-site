@@ -1,0 +1,35 @@
+/* Terms and Privacy. Same look as the rest of the site; the top menu and footer come from build/nav.py and build/footer.py */
+:root{color-scheme:light;--paper:#f3efe6;--card:#fbfbf8;--ink:#151515;--muted:#5b5c55;--line:#d3d4cc;--sage:#dfe9da;--accent:#c4692f;--mono:'Geist Mono',ui-monospace,monospace;--sans:'Geist',ui-sans-serif,system-ui,sans-serif;--display:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+.skip{position:absolute;left:1rem;top:-6rem;z-index:40;padding:.7rem 1rem;background:var(--ink);color:#fff}.skip:focus{top:1rem}
+.brand{display:flex;align-items:center;text-decoration:none}.brand img{display:block}
+.page{width:min(1032px,100% - 48px);margin-inline:auto;padding-top:56px}
+.page a{color:var(--ink);text-underline-offset:4px;text-decoration-thickness:1px;overflow-wrap:anywhere}.page a:hover{text-decoration-thickness:2px}
+.page a:focus-visible{outline:3px solid #d8b14a;outline-offset:3px}
+.eyebrow{margin:0 0 16px;font-size:14px;line-height:1.2;font-weight:500;color:var(--muted)}
+h1{margin:0;font:700 clamp(38px,5vw,56px)/1.04 var(--display);letter-spacing:-.03em}
+.lede{margin:18px 0 0;font-size:20px;line-height:1.5;max-width:36em}
+.meta{display:flex;flex-wrap:wrap;gap:4px 24px;margin:18px 0 0;font-size:14px;color:var(--muted)}
+.policy-tabs{display:flex;gap:10px;margin:32px 0 48px}
+.page .policy-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:7px;background:var(--card);font-size:15px;font-weight:600;line-height:1.2;text-decoration:none}
+.page .policy-tabs a:hover{background:#e4e5de}.page .policy-tabs a[aria-current=page]{background:var(--ink);color:#fff}
+.policy-layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:64px;align-items:start}
+.contents{order:2;position:sticky;top:96px;max-height:calc(100vh - 120px);overflow:auto;font-size:14px}
+.contents h2{margin:0 0 12px;font:600 14px/1.3 var(--sans)}
+.contents ol{list-style:none;margin:0;padding:0;border-left:1.5px solid var(--line)}
+.page .contents a{display:block;padding:5px 0 5px 14px;line-height:1.4;color:var(--muted);text-decoration:none}.page .contents a:hover{color:var(--ink);text-decoration:underline}
+.policy-body{min-width:0;max-width:44rem}.policy-body>p:first-child{margin-top:0}
+.policy-body section{margin:48px 0 0;scroll-margin-top:96px}
+.policy-body h2{margin:0 0 14px;font:700 26px/1.2 var(--display);letter-spacing:-.02em}
+.policy-body h3{margin:26px 0 6px;font-size:17px;line-height:1.4;font-weight:600}
+.policy-body p{margin:14px 0}.policy-body ul{list-style:none;margin:14px 0;padding:0}
+.policy-body li{position:relative;margin:9px 0;padding-left:22px}.policy-body li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--accent)}
+.notice,.policy-body .contact{padding:22px 24px;border:1.5px solid var(--ink);border-radius:10px;box-shadow:4px 4px 0 var(--line)}
+.notice{margin:28px 0 0;background:var(--sage)}.policy-body .contact{background:var(--card)}
+.notice p,.contact p{margin:0}.notice p+p,.contact p+p{margin-top:10px}
+.back-top{display:inline-flex;align-items:center;min-height:44px;margin-top:24px;font-size:15px;font-weight:600}
+@media(max-width:860px){.policy-layout{grid-template-columns:minmax(0,1fr);gap:36px}.contents{order:0;position:static;max-height:none;padding:18px 20px;background:var(--card);border:1.5px solid var(--ink);border-radius:10px}.contents ol{border:0;display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.page .contents a{padding:9px 0}.policy-body{max-width:none}}
+@media(max-width:600px){.page{width:calc(100% - 32px);padding-top:32px}.lede{font-size:18px}.policy-tabs{margin:26px 0 32px}.page .policy-tabs a{flex:1;justify-content:center;padding:0 10px}.contents ol{grid-template-columns:1fr}.policy-body h2{font-size:23px}.notice,.policy-body .contact{padding:18px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{body{background:#fff;color:#000;font-size:10pt}.page{width:100%;padding:0}header.ghn,.policy-tabs,.contents,.back-top,.skip{display:none}.policy-layout{display:block}.policy-body{max-width:none}.policy-body section{margin-top:1.25rem}.policy-body h2,.policy-body h3{break-after:avoid}.notice,.contact{box-shadow:none;background:#fff;break-inside:avoid}}

@@ -1,0 +1,44 @@
+# Glasshand
+
+> Dedicated physical iPhones and Macs for agents. Monthly subscriptions, human email OTP approval, and authenticated screen/input control.
+
+Glasshand rents real iPhones and Mac minis by the month to companies and developers whose AI agents need a real Apple device. Each device is dedicated to one customer. The agent sees the screen and taps, clicks and types through an API, and people can watch live and take over. With a US eSIM, each iPhone has its own number for iMessage, texts and sign-in codes. An iPhone SE is $60 a month and a Mac mini M4 is $90 a month.
+
+- [Agent instructions](https://glasshand.com/agents.md): authentication, rentals, cancellation, connecting and trust boundaries.
+- [OpenAPI reference](https://api.glasshand.com/openapi.json): machine-readable REST API schema.
+- [Human dashboard](https://app.glasshand.com): sign in, approve agents, manage rentals, control devices and billing.
+
+Open registration and live monthly rentals: iPhone $60 USD/month; Mac $90 USD/month, plus applicable tax. The human approves payment in Stripe. Check API catalog billingMode and available before presenting a purchase. Checkout rechecks stock: unavailable devices join the waitlist immediately without Stripe or a charge; unknown availability can be retried.
+
+- [Terms of service](https://glasshand.com/terms)
+- [Privacy policy](https://glasshand.com/privacy)
+
+## Pages
+
+Each page below is also available as plain text by adding .md to its address.
+
+- [Glasshand: real iPhones and Macs for AI agents](https://glasshand.com/): what Glasshand is, what a real device is for, and common questions. Plain text at https://glasshand.com/index.md.
+- [How an AI agent controls a real iPhone or Mac](https://glasshand.com/how-control-works): the step-by-step path from agent to controller to device.
+- [Glasshand pricing](https://glasshand.com/pricing): iPhone $60 a month, Mac mini $90 a month, month to month. Fleet orders get a custom price.
+- [Questions about Glasshand, answered](https://glasshand.com/faq): Answers to common questions about renting a real iPhone or Mac for your AI agent: price, setup, phone numbers, sign-in codes, safety and refunds.
+- [Rent a real iPhone for your AI agent](https://glasshand.com/real-iphone): Glasshand iPhone: a dedicated iPhone SE (3rd generation) your AI agent controls through the screen.
+- [Rent a Mac mini for your AI agent](https://glasshand.com/mac-mini): Glasshand Mac mini: a dedicated M4 Mac mini with 16 GB of memory that your AI agent controls through the screen.
+- [How does a coding agent test an app on a real iPhone?](https://glasshand.com/iphone-testing): Glasshand rents the real iPhone your coding agent or testing product runs on.
+- [Should my coding agent have its own Mac?](https://glasshand.com/mac-for-coding-agents): Glasshand rents dedicated Mac mini M4s that your coding agents control through the screen.
+- [How do AI agents get a number for iMessage and SMS?](https://glasshand.com/texts-and-codes): A real iPhone with its own number lets your AI agent send iMessage and texts and get sign-in codes.
+- [How do I give an AI employee its own iPhone and Mac?](https://glasshand.com/ai-employees): Building AI employees? Glasshand rents the dedicated iPhone and Mac mini each one works on.
+- [Xcode simulator vs. real iPhone: which do I need for testing?](https://glasshand.com/compare/real-iphone-vs-simulator): The simulator is enough for layout and logic. You need a real iPhone for true speed, real text codes and anything that involves another company’s app. Most teams should use both, and Glasshand rents the real iPhone.
+- [Buying vs. renting Mac minis: which is better for AI agents?](https://glasshand.com/compare/buy-or-rent-a-mac-mini): Rent when your agents need several Macs, when the number changes, or when nobody on your team wants to run hardware. Each Glasshand Mac mini is $90 a month, ready for your agent to connect. Buy when you need one Mac for a year or more and can look after it.
+- [Buying vs. renting iPhones: which is better for AI agents?](https://glasshand.com/compare/buy-or-rent-iphones): Rent when agents need iPhones around the clock, when the number changes, or when nobody wants to look after a rack of phones. Each Glasshand iPhone is $60 a month and connects through one API. Buy your own when you need several iPhone models or hands on the device.
+- [Hourly vs. monthly cloud Mac rental: which is best for AI agents?](https://glasshand.com/compare/cloud-macs): Rent by the month for agents that work most days, and by the hour for a job that ends in a day or two. At $90 a month, a Glasshand Mac costs about 12 cents an hour if it stays on.
+- [How do I give Claude Code, Codex or Cursor a real iPhone?](https://glasshand.com/guides/give-your-agent-a-real-iphone): Paste one line into your agent, approve it, and pay $60 for the month. Your agent then connects to a real Glasshand iPhone it can see, tap and type on. There is nothing to install.
+- [Is it safe to let an AI agent use a rented iPhone or Mac?](https://glasshand.com/guides/is-it-safe): Yes, if you limit what the agent can reach. A Glasshand device is yours alone, no agent gets in until you approve it, and it is reset when you release it. The main risk is the accounts you sign in to, so give the agent its own.
+- [Why do apps ban automated accounts?](https://glasshand.com/guides/why-accounts-get-banned): Mostly because of how the account behaves. New accounts, high volume and one-sided messaging all draw attention, and many apps forbid automation outright. A real iPhone, including one from Glasshand, does not prevent a ban.
+- [How can an AI agent use apps that have no API?](https://glasshand.com/apps): Many services have no website and no API. On a Glasshand iPhone your AI agent installs the app from the App Store and taps through it like a person would.
+- [Can AI agents use Instagram and TikTok on an iPhone?](https://glasshand.com/apps/instagram-and-tiktok): What a real iPhone gives an AI agent on Instagram and TikTok: the real apps, its own number and a real carrier.
+- [Glasshand guides](https://glasshand.com/guides): Guides for teams building with AI agents: add real iPhones and Macs to a product, run many at once, keep them safe, and choose between buying and renting.
+- [How do I add real iPhones and Macs to my AI agent product?](https://glasshand.com/guides/build-on-real-iphones-and-macs): Rent a device for each agent that works at the same time, then control them all through one API: take a screenshot, send a tap, look again. Your product brings the agent. Glasshand brings the real iPhone or Mac.
+- [How do I give Claude Code or Codex its own Mac?](https://glasshand.com/guides/give-your-agent-a-mac): Ask your agent to rent a Glasshand Mac mini, approve it, and pay $90 for the month. It gets a Mac mini of its own and works through the screen, keyboard and mouse, including Xcode and Terminal.
+- [How do I build and publish an iPhone app without a Mac?](https://glasshand.com/guides/ship-an-iphone-app-without-a-mac): You need a Mac to build the app, but you do not have to own it. Write code on any computer, build on a rented Mac with Xcode, such as a Glasshand Mac mini, test through TestFlight, then submit to the App Store.
+- [Glasshand docs](https://glasshand.com/docs): Connect an AI agent to a real iPhone or Mac. Quick start with curl, every action and request, live picture, errors, and an agents.md file to copy.
+- [Book a Demo](https://glasshand.com/demo): Pick a time for a free 20-minute Zoom call with Glasshand about building your AI agent or dev tool on real iPhones and Macs, from one device to a fleet.

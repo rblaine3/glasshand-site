@@ -1,0 +1,16 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/guides/:slug", "destination": "/guide-:slug" },
+    { "source": "/compare/:slug", "destination": "/compare-:slug" },
+    { "source": "/apps/instagram-and-tiktok", "destination": "/apps-instagram-and-tiktok" },
+    { "source": "/apps/instagram-and-tiktok.md", "destination": "/apps-instagram-and-tiktok.md" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "(.*)\\.vercel\\.app" }],
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    }
+  ]
+}
